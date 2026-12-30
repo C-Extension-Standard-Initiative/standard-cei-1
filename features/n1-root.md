@@ -13,4 +13,4 @@ Feature Standard: CEI 1:2026
 | [宏](https://cextension.miraheze.org/wiki/%E9%A2%84%E5%A4%84%E7%90%86%E5%99%A8) | `__STDCEX__` | `1` |
 | [宏](https://cextension.miraheze.org/wiki/%E9%A2%84%E5%A4%84%E7%90%86%E5%99%A8) | `__STDCEX_VERSION__` | `202602L` |
 | [宏](https://cextension.miraheze.org/wiki/%E9%A2%84%E5%A4%84%E7%90%86%E5%99%A8) | `__cextension` | `202602L` |
-| [宏](https://cextension.miraheze.org/wiki/%E9%A2%84%E5%A4%84%E7%90%86%E5%99%A8) | `__STDC__` | `has_flag("NO_BREAK_CHANGE")`?`1`:`0` |
+| [宏](https://cextension.miraheze.org/wiki/%E9%A2%84%E5%A4%84%E7%90%86%E5%99%A8) | `__STDC__` | `has_flag("NO_BREAK_CHANGE")`<sup title="has_flag仅为标准文本中的注记符">\[注\]</sup>?`1`:`0` |
