@@ -9,7 +9,7 @@ Feature Standard: CEI 1:2026
 # 列表
 | 类型 | 名称 | 数值/效果 |
 | --- | :---: | ---: |
-| 标准指定的编译选项 | 代号`NO_BREAK_CHANGE | 启用破坏性变更 |
+| 标准指定的编译选项 | 代号`NO_BREAK_CHANGE | 禁用破坏 ISO C 兼容性的破坏性变更 |
 | [宏](https://cextension.miraheze.org/wiki/%E9%A2%84%E5%A4%84%E7%90%86%E5%99%A8) | `__STDCEX__` | `1` |
 | [宏](https://cextension.miraheze.org/wiki/%E9%A2%84%E5%A4%84%E7%90%86%E5%99%A8) | `__STDCEX_VERSION__` | `202602L` |
 | [宏](https://cextension.miraheze.org/wiki/%E9%A2%84%E5%A4%84%E7%90%86%E5%99%A8) | `__cextension` | `202602L` |
