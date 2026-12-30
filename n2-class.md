@@ -1,0 +1,13 @@
+Feature Name: 类的语法、语义与设计  
+Feature Index: class  
+Feature Author: up-th-bilibili(1710318399@qq.com)  
+Feature Statement: Draft  
+***
+# 简介
+类是一种高级语言抽象，其是有用且常用的，有助于使程序员更关注语义而非语法。
+
+本 Feature 为 CEI 1 (C-Extension) 中的类定义了语法、语义，并对类进行了设计，有助于程序员能够进行抽象，同时在运行时仍保证运行速度。
+
+# 类的语法
+
+类的声明语法被定义为 *attrbute_list* **class** *class_name* `[` \< *generic_type* \> `]` `[` **(** `[` *base_list* `]` **)** `]` (粗体表示不可变成分，斜体表示可变成分，普通体的`[]`表示可选)，如为声明，使用时需带分号，实现的语法与此相同，但携带的并非分号，而是类体。
