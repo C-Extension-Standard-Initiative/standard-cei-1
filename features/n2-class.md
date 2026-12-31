@@ -2,7 +2,8 @@ Feature Name: 类的语法、语义与设计
 Feature Index: class  
 Feature Author: up-th-bilibili(1710318399@qq.com)  
 Feature Statement: Draft  
-Feature Standard: CEI 1:2026
+Feature Standard: CEI 1:2026  
+Feature Registered Date: 2026/12/30  
 ***
 # 简介
 类是一种高级语言抽象，其是有用且常用的，有助于使程序员更关注语义而非语法。
