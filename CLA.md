@@ -6,6 +6,6 @@ This contributor license agreement has [a Chinese version](#条款) and [an Engl
 
 # 条款
 
-If you accept this CLA.
+If you accept this CLA. And you come from the comment. You can copy "I have read the CLA and I fully accept this agreement." to the comment and reply.
 
-如果你接受本 CLA。
+如果你接受本 CLA，并且你来自评论处的引导，那么你可以复制"I have read the CLA and I fully accept this agreement."至评论并回复。
