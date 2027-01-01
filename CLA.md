@@ -5,3 +5,7 @@ This contributor license agreement has [a Chinese version](#条款) and [an Engl
 # Clause
 
 # 条款
+
+If you accept this CLA.
+
+如果你接受本 CLA。
