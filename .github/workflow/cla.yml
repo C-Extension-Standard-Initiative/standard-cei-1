@@ -1,0 +1,33 @@
+name: "CLA Assistant"
+on:
+  issue_comment:
+    types: [created]
+  pull_request_target:
+    types: [opened, closed, synchronize]
+
+permissions:
+  actions: write
+  contents: write
+  pull-requests: write
+  statuses: write
+
+jobs:
+  CLAAssistant:
+    runs-on: ubuntu-latest
+    steps:
+      - name: "CLA Assistant"
+        if: (github.event.comment.body == 'recheck' || github.event.comment.body == 'I was read CLA and I am complete accept this agreement.') || github.event_name == 'pull_request_target'
+        uses: contributor-assistant/github-action@v2.6.1
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          path-to-signatures: 'signatures/version1/cla.json'
+          path-to-document: 'https://github.com/C-Extension-Standard-Initiative/standard-cei-1/blob/main/CLA.md'
+          branch: 'main'
+          allowlist: bot*
+          custom-notsigned-prcomment: |
+            Thanks for the contribution.
+            Before we can merge, you need to sign the [Contributor License Agreement](https://github.com/C-Extension-Standard-Initiative/standard-cei-1/blob/main/CLA.md).
+            We need your authorization. Otherwise we cannot confidently use your contribution.
+            How to sign: open the CLA document, go to the section at the very end, and reply to this comment with the exact sentence given there — copy it character for character (case-sensitive).
+            You only sign once — the CLA covers all your future PRs to this project.
