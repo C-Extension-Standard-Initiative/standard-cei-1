@@ -16,7 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: "CLA Assistant"
-        if: (github.event.comment.body == 'recheck' || github.event.comment.body == 'I was read CLA and I am complete accept this agreement.') || github.event_name == 'pull_request_target'
+        if: (github.event.comment.body == 'recheck' || github.event.comment.body == 'I have read the CLA and I fully accept this agreement.') || github.event_name == 'pull_request_target'
         uses: contributor-assistant/github-action@v2.6.1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -25,6 +25,10 @@ jobs:
           path-to-document: 'https://github.com/C-Extension-Standard-Initiative/standard-cei-1/blob/main/CLA.md'
           branch: 'main'
           allowlist: bot*
+
+          # 显式声明机器人认可的签署短语，必须与 if 条件逐字符一致
+          custom-pr-sign-comment: 'I have read the CLA and I fully accept this agreement.'
+
           custom-notsigned-prcomment: |
             Thanks for the contribution.
             Before we can merge, you need to sign the [Contributor License Agreement](https://github.com/C-Extension-Standard-Initiative/standard-cei-1/blob/main/CLA.md).
